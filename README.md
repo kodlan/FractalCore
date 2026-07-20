@@ -9,11 +9,14 @@ A cross-platform fractal explorer written in Python.
 
 ## Setup
 
-Create the project virtual environment (a local `.venv/` folder):
+Create the virtual environment and install all dependencies from the lockfile:
 
 ```bash
-uv venv --python 3.13
+uv sync
 ```
+
+This creates a local `.venv/` folder and installs the project's dependencies
+(including dev dependencies such as `pytest`).
 
 ## Activating the environment
 
@@ -38,4 +41,20 @@ activating it:
 uv run python --version
 ```
 
-> Dependency management will be added in a later step.
+## Running the application
+
+```bash
+uv run python -m fractalcore.app
+```
+
+This opens the FractalCore window (currently a placeholder while the
+application is being built up).
+
+## Running tests
+
+```bash
+uv run pytest
+```
+
+The GUI tests run headless (no window appears) using Qt's `offscreen`
+platform.

@@ -1,0 +1,1 @@
+"""GUI layer: windows and widgets for FractalCore."""
